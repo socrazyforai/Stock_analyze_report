@@ -1,67 +1,73 @@
 {
-  "date": "20261201",
+  "date": "20261203",
   "twse": {
-    "date": "20261201",
-    "margin_buy_units": 482103,
-    "margin_sell_units": 480771,
-    "margin_redemp_units": 6929,
-    "margin_prev_units": 8711806,
-    "margin_today_units": 8706209,
-    "margin_change_units": -5597,
-    "short_buy_units": 20889,
-    "short_sell_units": 24374,
-    "short_redemp_units": 1033,
-    "short_prev_units": 188172,
-    "short_today_units": 190624,
-    "short_change_units": 2452,
-    "margin_buy_money": 29583350,
-    "margin_sell_money": 26231013,
-    "margin_redemp_money": 364480,
-    "margin_prev_money": 431064581,
-    "margin_today_money": 434052438,
-    "margin_change_money": 2987857
+    "date": "20261203",
+    "margin_buy_units": 336770,
+    "margin_sell_units": 358091,
+    "margin_redemp_units": 9969,
+    "margin_prev_units": 8626384,
+    "margin_today_units": 8595094,
+    "margin_change_units": -31290,
+    "short_buy_units": 19332,
+    "short_sell_units": 25756,
+    "short_redemp_units": 2298,
+    "short_prev_units": 202320,
+    "short_today_units": 206446,
+    "short_change_units": 4126,
+    "margin_buy_money": 24722344,
+    "margin_sell_money": 20214941,
+    "margin_redemp_money": 795065,
+    "margin_prev_money": 434179578,
+    "margin_today_money": 437891916,
+    "margin_change_money": 3712338
   },
   "tpex": {
-    "date": "20261201",
-    "tpex_margin_buy": 0,
-    "tpex_margin_sell": 0,
-    "tpex_margin_redemp": 0,
-    "tpex_margin_prev": 0,
-    "tpex_margin_today": 0,
-    "tpex_margin_change": 0,
-    "tpex_short_buy": 0,
-    "tpex_short_sell": 0,
-    "tpex_short_redemp": 0,
-    "tpex_short_prev": 0,
-    "tpex_short_today": 0,
-    "tpex_short_change": 0
+    "date": "20261203",
+    "tpex_margin_buy": 65794,
+    "tpex_margin_sell": 48854,
+    "tpex_margin_redemp": 1676,
+    "tpex_margin_prev": 1878769,
+    "tpex_margin_today": 1894033,
+    "tpex_margin_change": 15264,
+    "tpex_short_buy": 2330,
+    "tpex_short_sell": 3668,
+    "tpex_short_redemp": 1985,
+    "tpex_short_prev": 27293,
+    "tpex_short_today": 26646,
+    "tpex_short_change": -647,
+    "tpex_margin_prev_money": 0,
+    "tpex_margin_today_money": 0,
+    "tpex_margin_change_money": 0,
+    "tpex_margin_buy_money": 0,
+    "tpex_margin_sell_money": 0,
+    "tpex_margin_redemp_money": 0
   },
   "fund": {
     "dealers_self": {
-      "buy": 104.79,
-      "sell": 116.13,
-      "net": -11.34
+      "buy": 96.67,
+      "sell": 54.44,
+      "net": 42.22
     },
     "dealers_hedge": {
-      "buy": 43.28,
-      "sell": 29.95,
-      "net": 13.34
+      "buy": 46.71,
+      "sell": 16.63,
+      "net": 30.08
     },
     "sitc": {
-      "buy": 606.94,
-      "sell": 361.1,
-      "net": 245.84
+      "buy": 311.04,
+      "sell": 218.72,
+      "net": 92.32
     },
     "foreign": {
-      "buy": 3971.97,
-      "sell": 3954.37,
-      "net": 17.61
+      "buy": 3096.72,
+      "sell": 2752.95,
+      "net": 343.77
     },
     "total": {
-      "buy": 4726.99,
-      "sell": 4461.55,
-      "net": 265.44
+      "buy": 3551.13,
+      "sell": 3042.74,
+      "net": 508.39
     }
   },
-  "updated_at": "2026-12-02T12:28:50.232Z"
+  "updated_at": "2026-12-03T16:36:31.498Z"
 }
